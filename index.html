@@ -9,55 +9,166 @@
 
 <body>
 
-<!-- HEADER -->
-<header>
-    <div class="header-container">
-        <img src="images/rcb-logo.jpeg" class="logo">
-        <h1>Royal Challengers Bangalore</h1>
-    </div>
-</header>
+<!-- PARTICLES -->
+<canvas id="particles"></canvas>
+<div class="progress-bar"></div>
 
-<!-- NAVBAR -->
-<nav>
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#players">Squad</a></li>
-        <li><a href="#matches">Matches</a></li>
-        <li><a href="#stats">Statistics</a></li>
-        <li><a href="#fan">Fan Zone</a></li>
-    </ul>
+<!-- NEW MINIMAL HERO -->
+<section class="hero-new">
+
+<nav class="top-nav">
+    <div class="brand">RCB</div>
+    <div class="menu">
+        <a href="#about">About</a>
+        <a href="#players">Squad</a>
+        <a href="#matches">Matches</a>
+        <a href="#stats">Stats</a>
+        <a href="#fan">Fan Zone</a>
+    </div>
 </nav>
 
-<!-- HERO SECTION -->
-<section id="home" class="hero">
-    <div class="hero-content">
-        <h2>Welcome to RCB Fan Hub</h2>
-        <p>Experience the passion, pride, and power of Royal Challengers Bangalore.</p>
-        
+<div class="hero-center">
+
+    <div class="logo-circle">
+        <img src="images/rcb-logo.jpeg" alt="RCB Logo">
     </div>
+
+    <h1>ROYAL CHALLENGERS BANGALORE</h1>
+    <p>The Pride of Bengaluru. The Heart of IPL.</p>
+
+</div>
+
+<div class="scroll-indicator"></div>
+
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-    <h2>About RCB</h2>
+<!-- ABOUT SECTION -->
+<section id="about" class="about-modern">
+
+<div class="about-wrapper">
+
+<div class="about-image">
+
+    <img src="images/stadium.jpg" alt="RCB Stadium" class="stadium-img">
+
+    <div class="team-overlay">
+        <img src="images/rcb-team.png" alt="RCB Team" class="team-img">
+    </div>
+
+</div>
+<div class="about-content">
+    <h2>About Royal Challengers Bangalore</h2>
     <p>
-        Royal Challengers Bangalore is one of the most popular IPL teams.
-        Founded in 2008, RCB has legendary players like Virat Kohli and has one of the strongest fanbases in the IPL.
+        Royal Challengers Bangalore is one of the most electrifying franchises
+        in the Indian Premier League. Since 2008, RCB has built a legacy of
+        fearless cricket, iconic leadership, and unmatched fan loyalty.
     </p>
+
+    <div class="about-highlights">
+        <div class="highlight">
+            <h3>3</h3>
+            <p>IPL Finals</p>
+        </div>
+
+        <div class="highlight">
+            <h3>7263+</h3>
+            <p>Kohli Runs</p>
+        </div>
+
+        <div class="highlight">
+            <h3>2008</h3>
+            <p>Established</p>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
 </section>
 
-<section id="achievements">
+<!-- ================= ACHIEVEMENTS ================= -->
+<!-- ================= ACHIEVEMENTS ================= -->
+<section id="achievements" class="timeline-section">
 
-<h2>Team Achievements</h2>
+<h2 class="section-title">RCB Major Achievements</h2>
 
-<p>
+<div class="timeline">
 
-• IPL Runner-up: 2009, 2011, 2016  
-• Highest fan base in IPL  
-• Virat Kohli highest run scorer in IPL history  
+    <div class="timeline-item">
+        <div class="timeline-year">2009</div>
+        <div class="timeline-content">
+            <h3>IPL Finalist</h3>
+            <p>Reached the IPL Final in 2009.</p>
+        </div>
+    </div>
 
-</p>
+    <div class="timeline-item">
+        <div class="timeline-year">2011</div>
+        <div class="timeline-content">
+            <h3>IPL Finalist</h3>
+            <p>Finished runners-up in IPL 2011.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">2016</div>
+        <div class="timeline-content">
+            <h3>Historic Season</h3>
+            <p>Kohli scored 973 runs — highest in single IPL season.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-content">
+            <h3>Champions (Fan Celebration)</h3>
+            <p>RCB won the IPL 2025 final by defeating Punjab Kings — fan celebration on this achievement.</p>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- ================= PLAYER SPOTLIGHT ================= -->
+<section id="spotlight" class="spotlight-section">
+
+<h2 class="section-title">Player Spotlight</h2>
+
+<div class="spotlight-card">
+
+    <div class="spotlight-image">
+        <img src="images/kohli.jpeg" alt="Virat Kohli">
+    </div>
+
+    <div class="spotlight-content">
+        <h3>Virat Kohli</h3>
+        <p>
+            The heartbeat of RCB. With unmatched consistency and passion,
+            Kohli has been the backbone of the franchise since 2008.
+        </p>
+
+        <div class="spotlight-stats">
+            <div>
+                <h4>7263+</h4>
+                <span>IPL Runs</span>
+            </div>
+
+            <div>
+                <h4>973</h4>
+                <span>Best Season Runs</span>
+            </div>
+
+            <div>
+                <h4>8</h4>
+                <span>Centuries</span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
 
 </section>
 
@@ -96,123 +207,93 @@
 
 <!-- MATCHES -->
 <section id="matches">
+    <h2>IPL Match Schedule 2025</h2>
 
-<h2>IPL Match Schedule 2025</h2>
+    <div class="grid">
 
-<div class="grid">
+        <div class="card">
+            <h3>RCB vs KKR</h3>
+            <p>Date: March 22, 2025</p>
+            <p>Venue: Eden Gardens, Kolkata</p>
+            <p>Time: 7:30 PM IST</p>
+        </div>
 
-<div class="card">
-<h3>RCB vs KKR</h3>
-<p>Date: March 22, 2025</p>
-<p>Venue: Eden Gardens, Kolkata</p>
-<p>Time: 7:30 PM IST</p>
-</div>
+        <div class="card">
+            <h3>RCB vs CSK</h3>
+            <p>Date: March 28, 2025</p>
+            <p>Venue: Chennai</p>
+            <p>Time: 7:30 PM IST</p>
+        </div>
 
-<div class="card">
-<h3>RCB vs CSK</h3>
-<p>Date: March 28, 2025</p>
-<p>Venue: Chennai</p>
-<p>Time: 7:30 PM IST</p>
-</div>
+        <div class="card">
+            <h3>RCB vs MI</h3>
+            <p>Date: April 7, 2025</p>
+            <p>Venue: Mumbai</p>
+            <p>Time: 7:30 PM IST</p>
+        </div>
 
-<div class="card">
-<h3>RCB vs GT</h3>
-<p>Date: April 2, 2025</p>
-<p>Venue: Bengaluru</p>
-<p>Time: 7:30 PM IST</p>
-</div>
-
-<div class="card">
-<h3>RCB vs MI</h3>
-<p>Date: April 7, 2025</p>
-<p>Venue: Mumbai</p>
-<p>Time: 7:30 PM IST</p>
-</div>
-
-<div class="card">
-<h3>RCB vs DC</h3>
-<p>Date: April 10, 2025</p>
-<p>Venue: Bengaluru</p>
-<p>Time: 7:30 PM IST</p>
-</div>
-
-<div class="card">
-<h3>RCB vs RR</h3>
-<p>Date: April 13, 2025</p>
-<p>Venue: Jaipur</p>
-<p>Time: 3:30 PM IST</p>
-</div>
-
-</div>
-
+    </div>
 </section>
 
-<!-- STATS -->
+<!-- STATISTICS -->
 <section id="stats">
+    <h2>Team Statistics</h2>
 
-<h2>Team Statistics</h2>
+    <table>
+        <tr>
+            <th>Player</th>
+            <th>Matches</th>
+            <th>Runs</th>
+            <th>Wickets</th>
+        </tr>
 
-<table>
+        <tr>
+            <td>Virat Kohli</td>
+            <td>237</td>
+            <td>7263</td>
+            <td>-</td>
+        </tr>
 
-<tr>
-<th>Player</th>
-<th>Matches</th>
-<th>Runs</th>
-<th>Wickets</th>
-</tr>
+        <tr>
+            <td>Glenn Maxwell</td>
+            <td>124</td>
+            <td>2719</td>
+            <td>31</td>
+        </tr>
 
-<tr>
-<td>Virat Kohli</td>
-<td>237</td>
-<td>7263</td>
-<td>-</td>
-</tr>
+        <tr>
+            <td>Mohammed Siraj</td>
+            <td>93</td>
+            <td>120</td>
+            <td>78</td>
+        </tr>
 
-<tr>
-<td>Glenn Maxwell</td>
-<td>124</td>
-<td>2719</td>
-<td>31</td>
-</tr>
-
-<tr>
-<td>Mohammed Siraj</td>
-<td>93</td>
-<td>120</td>
-<td>78</td>
-</tr>
-
-<tr>
-<td>Faf du Plessis</td>
-<td>145</td>
-<td>4571</td>
-<td>4</td>
-</tr>
-
-</table>
-
+        <tr>
+            <td>Faf du Plessis</td>
+            <td>145</td>
+            <td>4571</td>
+            <td>4</td>
+        </tr>
+    </table>
 </section>
 
 <!-- FAN ZONE -->
 <section id="fan">
+    <h2>Fan Zone</h2>
 
-<h2>Fan Zone</h2>
+    <p>Who is your favorite RCB player?</p>
 
-<p>Who is your favorite RCB player?</p>
+    <button onclick="vote('Virat Kohli')">Virat Kohli</button>
+    <button onclick="vote('Maxwell')">Maxwell</button>
+    <button onclick="vote('Siraj')">Siraj</button>
+    <button onclick="vote('Faf du Plessis')">Faf du Plessis</button>
 
-<button onclick="vote('Kohli')">Virat Kohli</button>
-<button onclick="vote('Maxwell')">Maxwell</button>
-<button onclick="vote('Siraj')">Siraj</button>
-<button onclick="vote('Faf du Plessis')">Faf du Plessis</button>
-
-
-<p id="result"></p>
-
+    <p id="result"></p>
 </section>
 
 <!-- FOOTER -->
 <footer>
-<p>© 2026 RCB Fan Website | ShadowFox Internship Project</p>
+    <p>© 2026 RCB Fan Website | ShadowFox Internship Project</p>
 </footer>
 
 <script src="script.js"></script>
